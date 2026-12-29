@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use spamcheck in your research or work, please cite it as below."
+title: "spamcheck"
+authors:
+  - family-names: "Elugam"
+    given-names: "Aman"
+    alias: "amanvicky"
+repository-code: "https://github.com/amanvicky/spamcheck"
+url: "https://github.com/amanvicky/spamcheck"
+abstract: "A naive-Bayes spam classifier trained on the UCI SMS Spam Collection, shipped as one JSON model."
+license: MIT
